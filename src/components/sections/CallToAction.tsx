@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 export default function CallToAction() {
     return (
         <section className="py-32 relative z-10 bg-brand-dark overflow-hidden">
@@ -17,12 +18,12 @@ export default function CallToAction() {
                 </p>
 
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                    <button className="w-full sm:w-auto px-8 py-4 bg-white text-brand-dark text-lg font-bold rounded-full hover:bg-gray-200 transition-colors">
+                    <Link href="#contact" className="w-full sm:w-auto px-8 py-4 bg-white text-brand-dark text-lg font-bold rounded-full hover:bg-gray-200 transition-colors inline-block text-center">
                         Schedule Demo
-                    </button>
-                    <button className="w-full sm:w-auto px-8 py-4 bg-transparent border border-white/20 text-white text-lg font-bold rounded-full hover:bg-white/5 transition-colors">
+                    </Link>
+                    <Link href="#contact" className="w-full sm:w-auto px-8 py-4 bg-transparent border border-white/20 text-white text-lg font-bold rounded-full hover:bg-white/5 transition-colors inline-block text-center">
                         Contact Sales
-                    </button>
+                    </Link>
                 </div>
             </div>
         </section>
