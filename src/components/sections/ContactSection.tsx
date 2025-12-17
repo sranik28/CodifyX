@@ -7,9 +7,9 @@ import { Textarea } from '@/components/ui/textarea';
 import { Label } from '@/components/ui/label';
 import { Mail, Phone, MapPin, Send } from 'lucide-react';
 import { useSearchParams } from 'next/navigation';
-import { useEffect, useState } from 'react';
+import { useEffect, useState, Suspense } from 'react';
 
-export default function ContactSection() {
+function ContactContent() {
     const searchParams = useSearchParams();
     const [message, setMessage] = useState('');
 
@@ -129,5 +129,13 @@ export default function ContactSection() {
                 </div>
             </div>
         </section>
+    );
+}
+
+export default function ContactSection() {
+    return (
+        <Suspense fallback={null}>
+            <ContactContent />
+        </Suspense>
     );
 }
